@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Output folders and recovered evidence
+output/
+logs/
+reports/
+recovered_files/
+android_acquisition/
+
+# Disk images and forensic images
+*.001
+*.dd
+*.raw
+*.img
+*.E01
+*.ad1
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
