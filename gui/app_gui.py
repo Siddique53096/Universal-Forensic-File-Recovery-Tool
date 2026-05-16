@@ -807,8 +807,8 @@ class UniversalRecoveryGUI:
         tb.columnconfigure(2, weight=1)
         ttk.Button(tb, text="📂 Open Recovered Files", style="Ghost.TButton",
                    command=self._open_recovered_folder).grid(row=0, column=0, padx=(0,6))
-        ttk.Button(tb, text="📊 Open CSV Report", style="Ghost.TButton",
-                   command=lambda: self._open_report("csv")).grid(row=0, column=1, padx=(0,6))
+        ttk.Button(tb, text="🌐 Open HTML Report", style="Ghost.TButton",
+                   command=lambda: self._open_report("html")).grid(row=0, column=1, padx=(0,6))
         ttk.Button(tb, text="📄 Open JSON Report", style="Ghost.TButton",
                    command=lambda: self._open_report("json")).grid(row=0, column=2, sticky="w")
         ttk.Button(tb, text="📜 Open Audit Log", style="Ghost.TButton",
@@ -936,7 +936,7 @@ class UniversalRecoveryGUI:
         n("  • The tool NEVER writes to your source drive — read-only")
         n("  • MD5 and SHA-256 hashes are computed for every recovered file")
         n("  • A full audit log is saved to output/logs/")
-        n("  • Reports are saved as CSV (for Excel) and JSON (for analysis)")
+        n("  • Reports are saved as a professional HTML report and JSON technical records")
         n()
         h("h2", "▌ INSTALLATION")
         text.insert("end", "  pip install pytsk3 adb-shell[usb]\n", "cmd")

@@ -99,7 +99,7 @@ UniversalRecovery/
 │   ├── drive_detector.py            ← copy here  (auto-detects drives)
 │   ├── recovery.py                  ← copy here  (file writing)
 │   ├── hashing.py                   ← copy here  (MD5/SHA-256)
-│   ├── report_generator.py          ← copy here  (CSV/JSON reports)
+│   ├── report_generator.py          ← copy here  (HTML/JSON reports)
 │   └── logger.py                    ← copy here  (audit trail)
 │
 └── gui/
